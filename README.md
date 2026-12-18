@@ -1,1 +1,3 @@
-# tds-2026-sep-ga6-q2-1797629320
+# TDS 2026 Sep GA6 - Question 2
+
+Automated script to solve the chart task.
