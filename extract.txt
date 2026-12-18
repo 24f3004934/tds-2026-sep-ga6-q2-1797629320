@@ -1,0 +1,4 @@
+import requests
+import json
+
+# Fetch chart data, compute required JSON, and submit to GitHub repository.
